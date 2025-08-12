@@ -1,0 +1,4 @@
+crewai
+oracledb
+python-dotenv
+crewai-tools

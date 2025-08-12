@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+venv/
+env/
+.venv/
+.env/
+
+# Fichiers de logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Dossiers de sortie, générés
+output/
+output/*
+
+# Fichiers de configuration sensibles
+.env
+
+# Docker
+docker-compose.override.yml
+Dockerfile
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# MacOS
+.DS_Store
+
+# Python packaging
+*.egg-info/
+dist/
+build/

@@ -1,0 +1,19 @@
+# Ignorer les fichiers python compilés
+__pycache__/
+*.pyc
+
+# Ignorer les dossiers et fichiers locaux inutiles
+.git/
+.vscode/
+.env
+
+# Ignorer les dossiers de dépendances locales
+node_modules/
+dist/
+
+# Ignorer les fichiers de logs
+*.log
+
+# Ignorer les fichiers système
+.DS_Store
+Thumbs.db
