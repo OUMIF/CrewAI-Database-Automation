@@ -1,0 +1,70 @@
+analyze_cahier_charge:
+  description: >
+    Analyser le cahier des charges PDF fourni pour identifier et extraire :
+    - Les exigences fonctionnelles liées aux bases de données
+    - Les spécifications techniques Oracle mentionnées
+    - Les contraintes de performance et de sécurité
+    - Les besoins en termes d'administration et de maintenance
+    - Les versions d'Oracle requises ou recommandées
+    - Les volumétries et charges de travail prévues
+    - Les exigences de haute disponibilité et de sauvegarde
+    
+    Structurer ces informations de manière claire et hiérarchisée pour faciliter 
+    la recherche de solutions techniques appropriées.
+  expected_output: >
+    Un rapport structuré contenant :
+    1. Résumé exécutif des exigences Oracle identifiées
+    2. Liste détaillée des spécifications techniques
+    3. Contraintes et exigences non-fonctionnelles
+    4. Points d'attention et risques identifiés
+    5. Recommandations pour la phase de recherche de syntaxes
+  agent: cahier_charge_analyst
+
+research_oracle_syntax:
+  description: >
+    Sur la base de l'analyse du cahier des charges, rechercher sur le web :
+    - Les syntaxes Oracle spécifiques aux exigences identifiées
+    - Les commandes d'administration appropriées
+    - Les scripts de configuration et d'optimisation
+    - Les bonnes pratiques pour chaque exigence technique
+    - Les exemples concrets d'implémentation
+    - Les solutions aux problèmes potentiels identifiés
+    - La documentation officielle Oracle pertinente
+    
+    Vérifier la compatibilité avec les versions Oracle requises et s'assurer 
+    que les solutions sont à jour et fiables.
+  expected_output: >
+    Un guide technique complet comprenant :
+    1. Dictionnaire des syntaxes Oracle classées par catégorie
+    2. Scripts et commandes commentés pour chaque exigence
+    3. Exemples d'implémentation avec explications
+    4. Références aux sources officielles Oracle
+    5. Notes sur la compatibilité des versions
+    6. Recommandations et bonnes pratiques
+    7. Solutions alternatives et optimisations possibles
+  agent: oracle_syntax_researcher
+  context:
+    - analyze_cahier_charge
+
+generate_implementation_guide:
+  description: >
+    Combiner l'analyse du cahier des charges avec les recherches de syntaxes 
+    pour créer un guide d'implémentation complet et personnalisé. Ce guide doit :
+    - Mapper chaque exigence du cahier des charges avec les syntaxes appropriées
+    - Proposer un plan de mise en œuvre étape par étape
+    - Inclure des scripts prêts à l'emploi
+    - Fournir des conseils de dépannage et de maintenance
+    - Proposer des tests de validation pour chaque composant
+  expected_output: >
+    Un guide d'implémentation Oracle personnalisé contenant :
+    1. Plan de mise en œuvre structuré par phases
+    2. Scripts SQL et commandes shell commentés et testables
+    3. Procédures de validation et de test
+    4. Guide de dépannage avec solutions courantes
+    5. Recommandations de monitoring et de maintenance
+    6. Checklist de mise en production
+    7. Documentation de référence rapide
+  agent: cahier_charge_analyst
+  context:
+    - analyze_cahier_charge
+    - research_oracle_syntax
