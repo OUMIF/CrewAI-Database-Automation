@@ -18,7 +18,8 @@ analyze_cahier_charge:
     3. Contraintes et exigences non-fonctionnelles
     4. Points d'attention et risques identifiés
     5. Recommandations pour la phase de recherche de syntaxes
-  agent: cahier_charge_analyst
+  # Supprimez cette ligne qui cause des problèmes:
+  # PDF: C:/Users/mehdi/clones/stage_Devoteam/CrewAi/projet/CrewAI-Database-Automation/src/docs/cahier_charge_oracle.pdf
 
 research_oracle_syntax:
   description: >
@@ -42,9 +43,6 @@ research_oracle_syntax:
     5. Notes sur la compatibilité des versions
     6. Recommandations et bonnes pratiques
     7. Solutions alternatives et optimisations possibles
-  agent: oracle_syntax_researcher
-  context:
-    - analyze_cahier_charge
 
 generate_implementation_guide:
   description: >
@@ -64,7 +62,3 @@ generate_implementation_guide:
     5. Recommandations de monitoring et de maintenance
     6. Checklist de mise en production
     7. Documentation de référence rapide
-  agent: cahier_charge_analyst
-  context:
-    - analyze_cahier_charge
-    - research_oracle_syntax

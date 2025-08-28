@@ -13,7 +13,7 @@ cahier_charge_analyst:
     Tu as une connaissance approfondie des architectures de bases de données 
     et des bonnes pratiques en matière de spécifications techniques.
   verbose: true
-  allow_delegation: true
+  allow_delegation: false
 
 oracle_syntax_researcher:
   role: >
