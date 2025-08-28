@@ -5,21 +5,12 @@ analyze_cahier_charge:
     - Les spécifications techniques Oracle mentionnées
     - Les contraintes de performance et de sécurité
     - Les besoins en termes d'administration et de maintenance
-    - Les versions d'Oracle requises ou recommandées
-    - Les volumétries et charges de travail prévues
-    - Les exigences de haute disponibilité et de sauvegarde
-    
-    Structurer ces informations de manière claire et hiérarchisée pour faciliter 
-    la recherche de solutions techniques appropriées.
   expected_output: >
     Un rapport structuré contenant :
     1. Résumé exécutif des exigences Oracle identifiées
     2. Liste détaillée des spécifications techniques
     3. Contraintes et exigences non-fonctionnelles
     4. Points d'attention et risques identifiés
-    5. Recommandations pour la phase de recherche de syntaxes
-  # Supprimez cette ligne qui cause des problèmes:
-  # PDF: C:/Users/mehdi/clones/stage_Devoteam/CrewAi/projet/CrewAI-Database-Automation/src/docs/cahier_charge_oracle.pdf
 
 research_oracle_syntax:
   description: >
@@ -28,21 +19,20 @@ research_oracle_syntax:
     - Les commandes d'administration appropriées
     - Les scripts de configuration et d'optimisation
     - Les bonnes pratiques pour chaque exigence technique
-    - Les exemples concrets d'implémentation
-    - Les solutions aux problèmes potentiels identifiés
-    - La documentation officielle Oracle pertinente
-    
-    Vérifier la compatibilité avec les versions Oracle requises et s'assurer 
-    que les solutions sont à jour et fiables.
   expected_output: >
-    Un guide technique complet comprenant :
-    1. Dictionnaire des syntaxes Oracle classées par catégorie
-    2. Scripts et commandes commentés pour chaque exigence
-    3. Exemples d'implémentation avec explications
-    4. Références aux sources officielles Oracle
-    5. Notes sur la compatibilité des versions
-    6. Recommandations et bonnes pratiques
-    7. Solutions alternatives et optimisations possibles
+    Un guide technique complet et détaillé.
+    
+    **Tu DOIS extraire le contenu pertinent des sites que tu visites.**
+    **Ne te contente JAMAIS de donner uniquement des liens.**
+    
+    Le rapport final DOIT inclure :
+    1. Une liste de syntaxes Oracle concrètes pour les exigences. Pour chaque syntaxe, fournis un exemple clair.
+    2. Une série de commandes d'administration prêtes à être utilisées.
+    3. Des exemples de scripts de configuration.
+    4. **Utilise des blocs de code markdown (```sql) pour tous les exemples de code et les commandes.**
+    5. Des références claires aux sources pour chaque information trouvée.
+    
+    **Une simple liste de liens ou un résumé général n'est PAS une réponse acceptable.**
 
 generate_implementation_guide:
   description: >
@@ -50,7 +40,7 @@ generate_implementation_guide:
     pour créer un guide d'implémentation complet et personnalisé. Ce guide doit :
     - Mapper chaque exigence du cahier des charges avec les syntaxes appropriées
     - Proposer un plan de mise en œuvre étape par étape
-    - Inclure des scripts prêts à l'emploi
+    - Inclure des scripts prêts à l'emploi avec des commentaires clairs
     - Fournir des conseils de dépannage et de maintenance
     - Proposer des tests de validation pour chaque composant
   expected_output: >
@@ -60,5 +50,3 @@ generate_implementation_guide:
     3. Procédures de validation et de test
     4. Guide de dépannage avec solutions courantes
     5. Recommandations de monitoring et de maintenance
-    6. Checklist de mise en production
-    7. Documentation de référence rapide
